@@ -6,4 +6,3 @@ Welcome to the Octopus Variable Copier Extension wiki!
 
 3. Now if everything worked and you have the necessary access, you will see a list of variable sets and have the option to copy them with their scopes or without any scopes.
 
-**Note: note that 
